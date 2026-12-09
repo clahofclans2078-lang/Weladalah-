@@ -1,0 +1,6 @@
+{
+  "name": "ClashFarmer",
+  "description": "Automated tactical farming overlay for Clash of Clans using AccessibilityService, MediaProjection, OpenCV template matching, and ML Kit OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ClashFarmer</string>
+    <string name="accessibility_service_label">ClashFarmer Gesture Engine</string>
+    <string name="accessibility_service_description">Executes automated tap and swipe gestures configured by you for ClashFarmer farming cycles. No screen text or personal data is collected.</string>
+    <string name="notification_channel_service">Bot Background Service</string>
+    <string name="notification_channel_alerts">Bot Safety Alerts</string>
+    <string name="notification_running_title">ClashFarmer Active</string>
+    <string name="notification_running_body">Screen capture and overlay controls are active.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+</resources>
